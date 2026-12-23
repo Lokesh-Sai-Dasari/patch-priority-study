@@ -1,0 +1,13 @@
+# Example input for "python run.py triage examples/sample_scan.txt".
+# These are real, well-known CVE IDs picked by hand to show every tier.
+# It is not a scan of any real organisation's systems.
+web01  Apache Log4j        CVE-2021-44228
+web01  OpenSSH             CVE-2024-6387
+vpn01  PAN-OS GlobalProtect CVE-2024-3400
+db01   PostgreSQL          CVE-2024-10979
+app02  curl                CVE-2023-38545
+app02  glibc               CVE-2023-4911
+app03  xz utils            CVE-2024-3094
+app03  OpenSSL             CVE-2022-3602
+ws11   7-Zip               CVE-2025-0411
+ws11   zlib                CVE-2022-37434
